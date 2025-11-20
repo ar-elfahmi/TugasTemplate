@@ -5,7 +5,7 @@ Template halaman kosong berbasis **Purple React Admin**, siap digunakan untuk me
 ## Fitur Utama
 
 * **Page Title** jelas di bagian atas.
-* **Breadcrumb**: Beranda > Halaman > Halaman Kosong.
+* **Breadcrumb**: Beranda > Halaman > Modern Dashboard.
 * **Card Component**: batas konten rapi, responsif, mudah dikustomisasi.
 
 ## Struktur
@@ -76,3 +76,4 @@ Chrome, Firefox, Safari, Edge (versi terbaru).
 ---
 
 Jika ingin versi **lebih pendek lagi**, tinggal beri instruksi.
+
